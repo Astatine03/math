@@ -1,0 +1,1 @@
+﻿<?php $conn=new mysqli("localhost","root","","login_db");if($conn->connect_error){die("conn error");} $res=$conn->query("SELECT * FROM userr"); echo "<pre>"; while($r=$res->fetch_assoc()){print_r($r);} echo "</pre>"; ?>
